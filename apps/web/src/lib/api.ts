@@ -125,7 +125,24 @@ export interface RunDetail {
   completed_at: string | null;
 }
 
+declare const __OHMFLUX_PUBLIC_DEMO__: boolean;
+export const publicDemo = __OHMFLUX_PUBLIC_DEMO__;
+
 async function req<T>(url: string, init?: RequestInit): Promise<T> {
+  if (publicDemo) {
+    const snapshots: Record<string, string> = {
+      '/api/v1/showcase': '/demo-data/showcase.json',
+      '/api/v1/benchmarks': '/demo-data/benchmarks.json',
+      '/api/v1/models': '/demo-data/models.json',
+    };
+    const snapshot = snapshots[url];
+    if (!snapshot || (init?.method && init.method.toUpperCase() !== 'GET')) {
+      throw new Error('This operation requires the private local installation.');
+    }
+    const response = await fetch(snapshot);
+    if (!response.ok) throw new Error('Recorded public evidence could not be loaded.');
+    return response.json() as Promise<T>;
+  }
   const res = await fetch(url, {
     headers: { 'Content-Type': 'application/json', ...(init?.headers ?? {}) },
     ...init,

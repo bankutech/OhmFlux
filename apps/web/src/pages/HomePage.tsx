@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { api } from '../lib/api';
+import { api, publicDemo } from '../lib/api';
 import { SignatureHeroArtwork } from '../components/SignatureHeroArtwork';
 import { StatusBadge } from '../components/Layout';
 import { useScrollReveal } from '../hooks/useReveal';
@@ -48,9 +48,14 @@ export function HomePage() {
                 Method &amp; scope
               </Link>
             </div>
+            {publicDemo && (
+              <p style={{ marginTop: 14, color: 'var(--ink-muted)', fontSize: '0.82rem' }}>
+                Public demo · recorded educational evidence. New simulations require the local installation.
+              </p>
+            )}
             {error && (
               <p className="mono" style={{ marginTop: 14, color: 'var(--vermilion-text)', fontSize: '0.82rem' }}>
-                Backend offline: {error}
+                {publicDemo ? 'Recorded evidence unavailable: ' : 'Backend offline: '}{error}
               </p>
             )}
           </div>
@@ -73,7 +78,7 @@ export function HomePage() {
             ) : (
               <div className="sig-canvas" style={{ minHeight: 340, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 <span className="mono" style={{ color: 'var(--instrument-muted)', fontSize: '0.84rem' }}>
-                  Assembling damped RLC transient on local CPU…
+                  {publicDemo ? 'Loading recorded educational evidence…' : 'Assembling damped RLC transient on local CPU.'}
                 </span>
               </div>
             )}
@@ -113,7 +118,7 @@ export function HomePage() {
               Measured evidence, including negative results
             </h2>
             <p style={{ margin: '0 0 24px', color: 'var(--ink-muted)', fontSize: '0.98rem', lineHeight: 1.62, maxWidth: '52ch' }}>
-              Every benchmark runs on this Windows ARM64 machine across topology-grouped splits. When feature extraction and policy overhead outweigh sub-millisecond direct LU solves, OhmFlux marks the policy <span className="mono">REFERENCE_ONLY</span> rather than claiming an unverified speedup.
+              The recorded benchmark suite ran on a Windows ARM64 machine across topology-grouped splits. When feature extraction and policy overhead outweigh sub-millisecond direct LU solves, OhmFlux marks the policy <span className="mono">REFERENCE_ONLY</span> rather than claiming an unverified speedup.
             </p>
             <Link to="/benchmarks" className="btn btn-secondary">
               Explore full benchmark suite <ArrowRight size={15} />

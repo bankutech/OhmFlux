@@ -1,0 +1,35 @@
+{
+  "framework": "vite",
+  "buildCommand": "pnpm run build:demo",
+  "outputDirectory": "dist-demo",
+  "rewrites": [
+    {
+      "source": "/workspace",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/workbench/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/runs/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/benchmarks",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/models",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/docs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/settings",
+      "destination": "/index.html"
+    }
+  ]
+}

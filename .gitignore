@@ -31,3 +31,5 @@ Thumbs.db
 *.log
 *.tmp
 ANTIGRAVITY_BUILD_BRIEF.md
+
+apps/web/dist-demo/

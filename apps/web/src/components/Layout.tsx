@@ -1,5 +1,6 @@
 import { NavLink, Link } from 'react-router-dom';
 import type { ReactNode } from 'react';
+import { publicDemo } from '../lib/api';
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
@@ -30,7 +31,7 @@ export function Layout({ children }: { children: ReactNode }) {
               Method
             </NavLink>
             <NavLink to="/settings" className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}>
-              Settings
+              {publicDemo ? 'Local setup' : 'Settings'}
             </NavLink>
             <Link to="/workspace" className="btn btn-primary" style={{ minHeight: 36, padding: '6px 14px', marginLeft: 6 }}>
               Open workbench
@@ -49,7 +50,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <div className="mono" style={{ display: 'flex', gap: 16 }}>
             <Link to="/docs">Grammar &amp; Scope</Link>
             <Link to="/benchmarks">Evidence</Link>
-            <Link to="/settings">Local Limits</Link>
+            <Link to="/settings">{publicDemo ? 'Local setup' : 'Local Limits'}</Link>
           </div>
         </div>
       </footer>

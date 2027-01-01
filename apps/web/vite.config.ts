@@ -1,8 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [react()],
+  define: { __OHMFLUX_PUBLIC_DEMO__: JSON.stringify(mode === 'demo') },
   server: {
     port: 5173,
     proxy: {
@@ -13,7 +14,7 @@ export default defineConfig({
     },
   },
   build: {
-    outDir: 'dist',
+    outDir: mode === 'demo' ? 'dist-demo' : 'dist',
     sourcemap: false,
   },
-});
+}));

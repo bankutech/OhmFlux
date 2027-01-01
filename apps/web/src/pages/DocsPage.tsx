@@ -1,3 +1,5 @@
+import { publicDemo } from '../lib/api';
+
 export function DocsPage() {
   return (
     <div className="container" style={{ padding: '28px 24px 48px', maxWidth: 920 }}>
@@ -47,7 +49,7 @@ eta = ||r||_inf / (||A||_inf ||x||_inf + ||b||_inf + eps) <= 1e-8`}
         <ul style={{ margin: 0, paddingLeft: 20, fontSize: '0.9rem', color: 'var(--ink-muted)', lineHeight: 1.7 }}>
           <li>No external <span className="mono">ngspice</span> comparator is currently installed on this Windows ARM64 host; verification runs in <span className="mono">guard_only</span> mode against the internal direct sparse LU baseline.</li>
           <li>Educational passive circuits only; not for production tape-out, hazardous voltage design, or safety-critical engineering.</li>
-          <li>All data, models, and runs stay strictly local under <span className="mono">127.0.0.1</span> with zero paid APIs or external telemetry.</li>
+          <li>{publicDemo ? 'This hosted replay contains fixed synthetic educational evidence only. Private data and new runs stay local under ' : 'All data, models, and runs stay strictly local under '} <span className="mono">127.0.0.1</span> with zero paid APIs or external telemetry.</li>
         </ul>
       </div>
     </div>

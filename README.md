@@ -59,3 +59,10 @@ GitHub Actions workflow: [.github/workflows/ci.yml](.github/workflows/ci.yml).
 
 ## License & Attribution
 MIT License ([LICENSE](LICENSE)) · Third-party & challenge attribution in [NOTICE](NOTICE) · Security model in [docs/SECURITY.md](docs/SECURITY.md).
+
+
+## Hosted portfolio demo
+
+The public Vercel build is a static, read-only replay of the existing educational backend showcase and measured benchmark/model snapshots. It retains the interactive homepage, response inspector, benchmark partitions and model registry; it cannot submit a solve, upload a netlist, access private local workspace state or invoke the private API. To run the full local workbench, follow the launch steps above.
+
+Reproduce the frozen educational evidence with `.venv/Scripts/python.exe scripts/export_public_demo.py` from the repository root. The exporter uses a temporary isolated data directory and only the fixed authored educational showcase plus tracked benchmark/model metadata. Then in `apps/web`, run `pnpm run build:demo` (Vercel root: `apps/web`, output: `dist-demo`). Measured times are recorded local CPU values, not the visitor's browser performance.
