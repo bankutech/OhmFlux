@@ -1,0 +1,23 @@
+OhmFlux — Third-Party & Challenge Attribution Notice
+
+Challenge Inspiration:
+  OhmFlux is an independent portfolio and research project inspired by
+  SCETATHON 2.0 (Industry 5.0, IN-07 Track A — learning-based improvements
+  to circuit/timing simulation runtime while maintaining numerical accuracy).
+  It is NOT an official organizer submission, endorsement, or partnership.
+
+Key Open-Source Libraries:
+  - NumPy (BSD-3-Clause)
+  - SciPy (BSD-3-Clause)
+  - scikit-learn (BSD-3-Clause)
+  - FastAPI (MIT)
+  - Pydantic (MIT)
+  - Uvicorn (BSD-3-Clause)
+  - React & React Router (MIT)
+  - Lucide Icons (ISC)
+  - Vite & TypeScript (MIT / Apache-2.0)
+
+External Simulator Reference:
+  ngspice is NOT bundled in this repository and is NOT required to run OhmFlux.
+  When absent, runs operate in explicit `guard_only` mode against the internal
+  direct sparse LU baseline (`direct_splu`).

@@ -1,0 +1,20 @@
+{
+  "max_input_bytes": 262144,
+  "max_components": 5000,
+  "max_unknowns": 1000,
+  "max_samples": 5000,
+  "max_matrix_rows": 15000,
+  "max_matrix_nnz": 300000,
+  "max_matrix_import_bytes": 10485760,
+  "default_wall_timeout_s": 30.0,
+  "extended_wall_timeout_s": 90.0,
+  "queue_max_pending": 8,
+  "max_workers": 1,
+  "blas_threads": 2,
+  "default_rtol": 1e-8,
+  "default_atol": 1e-10,
+  "default_backward_error_limit": 1e-8,
+  "default_voltage_tol_v": 1e-6,
+  "default_current_tol_a": 1e-8,
+  "default_rel_channel_tol": 1e-5
+}

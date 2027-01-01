@@ -1,0 +1,24 @@
+[project]
+name = "ohmflux"
+version = "0.1.0"
+description = "Adaptive circuit solver and numerical evidence workbench (local-first research product)."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "fastapi",
+    "pydantic",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "apps/api"]
+addopts = "-q"
