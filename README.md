@@ -1,5 +1,9 @@
 # OhmFlux
 
+**Live public demo:** [https://ohmflux.vercel.app](https://ohmflux.vercel.app)
+
+Recorded educational evidence explorer; new simulations require local installation.
+
 **Adaptive Circuit Solver & Numerical Evidence Workbench**  
 Local-first Windows ARM64 engineering research product independently inspired by SCETATHON 2.0 (Industry 5.0 · IN-07 Track A).
 
