@@ -1,16 +1,18 @@
 import { useEffect, useRef, useState } from 'react';
+import { useMotionPreference } from './useMotionPreference';
 
 export function useScrollReveal<T extends HTMLElement = HTMLDivElement>() {
   const ref = useRef<T | null>(null);
-  const [visible, setVisible] = useState(false);
+  const { motionEnabled } = useMotionPreference();
+  const [visible, setVisible] = useState(() => !motionEnabled);
 
   useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+    if (!motionEnabled) {
       setVisible(true);
       return;
     }
+    const el = ref.current;
+    if (!el || visible) return;
     const obs = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -21,11 +23,11 @@ export function useScrollReveal<T extends HTMLElement = HTMLDivElement>() {
           }
         }
       },
-      { threshold: 0.14, rootMargin: '0px 0px -36px 0px' },
+      { threshold: 0.12, rootMargin: '0px 0px -32px 0px' },
     );
     obs.observe(el);
     return () => obs.disconnect();
-  }, []);
+  }, [motionEnabled, visible]);
 
   return { ref, visible };
 }

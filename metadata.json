@@ -1,0 +1,4 @@
+{
+  "name": "OhmFlux",
+  "description": "Local-first passive-circuit and sparse numerical solver workbench with deterministic correctness guards, adaptive solver selection, and reproducible ARM64 benchmark evidence."
+}
