@@ -18,6 +18,12 @@ def test_artifact_store_blocks_path_traversal(tmp_path: Path):
         store.read_bytes("../secret.txt")
     with pytest.raises(ValueError, match="Path traversal"):
         store.read_bytes("..\\..\\windows\\win.ini")
+    for key in ("/etc/passwd", "C:/Windows/win.ini", "a/../b", "a//b", "."):
+        with pytest.raises(ValueError, match="Path traversal"):
+            store.read_bytes(key)
+    _, valid_key, _ = store.put_bytes(b"artifact")
+    assert store.read_bytes(valid_key) == b"artifact"
+
 
 
 def test_research_artifacts_integrity_and_honest_promotion_state():

@@ -152,6 +152,16 @@ class ArtifactStore:
         self.root.mkdir(parents=True, exist_ok=True)
 
     def _safe_path(self, relative_key: str) -> Path:
+        # Stored keys use POSIX separators on every platform; never accept
+        # Windows drive/UNC syntax or alternate path separators.
+        if (
+            not relative_key
+            or "\\" in relative_key
+            or ":" in relative_key
+            or "\x00" in relative_key
+            or any(part in {"", ".", ".."} for part in relative_key.split("/"))
+        ):
+            raise ValueError("Path traversal blocked in artifact store.")
         candidate = (self.root / relative_key).resolve()
         if not candidate.is_relative_to(self.root):
             raise ValueError("Path traversal blocked in artifact store.")
