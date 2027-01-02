@@ -24,8 +24,6 @@ A sparse solver-selection policy can look promising by selecting a faster algori
 
 ### System Architecture
 
-![System architecture diagram](docs/portfolio-architecture.svg)
-
 ```mermaid
 flowchart TD
     A["Educational circuit or sparse system"] --> B
