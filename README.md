@@ -24,14 +24,9 @@ A sparse solver-selection policy can look promising by selecting a faster algori
 
 ### System Architecture
 
-```mermaid
-flowchart TD
-    A["Educational circuit or sparse system"] --> B
-    B["Validated parser and matrix assembly"] --> C
-    C["Eligible solvers and policy"] --> D
-    D["Residual and fallback checks"] --> E
-    E["React run inspector and benchmark registry"]
-```
+![System Architecture](docs/portfolio-architecture.svg)
+
+[View Mermaid source](docs/portfolio-architecture.mmd)
 
 React/TypeScript interface → Python workspace API → strict parser and deterministic matrix assembly → feature extraction and eligible solvers → residual check and fallback → recorded result. The separate research package generates grouped benchmark cases and evaluates model promotion.
 

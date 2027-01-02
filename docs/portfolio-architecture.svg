@@ -1,1 +1,218 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" role="img" aria-labelledby="title description"><title id="title">OhmFlux system architecture</title><desc id="description">Educational circuit or sparse system then Validated parser and matrix assembly then Eligible solvers and policy then Residual and fallback checks then React run inspector and benchmark registry</desc><rect width="900" height="680" rx="24" fill="#f5f8f7"/><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#52716d"/></marker></defs><text x="450" y="53" text-anchor="middle" font-size="31" font-weight="bold" fill="#18323b" font-family="Arial, sans-serif">OhmFlux</text><text x="450" y="86" text-anchor="middle" font-size="22" fill="#41535a" font-family="Arial, sans-serif">System architecture</text><rect x="88" y="111" width="724" height="82" rx="14" fill="#ffffff" stroke="#b8c5c9" stroke-width="2"/><rect x="88" y="123" width="7" height="58" rx="3" fill="#258575"/><text x="450" y="160" text-anchor="middle" font-family="Arial, sans-serif" fill="#18323b" font-size="26" font-weight="bold">Educational circuit or sparse system</text><path d="M450 193 V219" fill="none" stroke="#52716d" stroke-width="3" marker-end="url(#arrow)"/><rect x="88" y="223" width="724" height="82" rx="14" fill="#ffffff" stroke="#b8c5c9" stroke-width="2"/><rect x="88" y="235" width="7" height="58" rx="3" fill="#258575"/><text x="450" y="272" text-anchor="middle" font-family="Arial, sans-serif" fill="#18323b" font-size="26" font-weight="bold">Validated parser and matrix assembly</text><path d="M450 305 V331" fill="none" stroke="#52716d" stroke-width="3" marker-end="url(#arrow)"/><rect x="88" y="335" width="724" height="82" rx="14" fill="#ffffff" stroke="#b8c5c9" stroke-width="2"/><rect x="88" y="347" width="7" height="58" rx="3" fill="#258575"/><text x="450" y="384" text-anchor="middle" font-family="Arial, sans-serif" fill="#18323b" font-size="26" font-weight="bold">Eligible solvers and policy</text><path d="M450 417 V443" fill="none" stroke="#52716d" stroke-width="3" marker-end="url(#arrow)"/><rect x="88" y="447" width="724" height="82" rx="14" fill="#ffffff" stroke="#b8c5c9" stroke-width="2"/><rect x="88" y="459" width="7" height="58" rx="3" fill="#258575"/><text x="450" y="496" text-anchor="middle" font-family="Arial, sans-serif" fill="#18323b" font-size="26" font-weight="bold">Residual and fallback checks</text><path d="M450 529 V555" fill="none" stroke="#52716d" stroke-width="3" marker-end="url(#arrow)"/><rect x="88" y="559" width="724" height="82" rx="14" fill="#ffffff" stroke="#b8c5c9" stroke-width="2"/><rect x="88" y="571" width="7" height="58" rx="3" fill="#258575"/><text x="450" y="608" text-anchor="middle" font-family="Arial, sans-serif" fill="#18323b" font-size="26" font-weight="bold">React run inspector and benchmark registry</text></svg>
+<svg role="img" aria-label="System architecture workflow" width="771pt" height="1648pt"
+ viewBox="0.00 0.00 771.00 1648.48" xmlns="http://www.w3.org/2000/svg">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 1630.48)">
+<title>Flow</title>
+<polygon fill="#f6f8f7" stroke="transparent" points="-18,18 -18,-1630.48 753,-1630.48 753,18 -18,18"/>
+<text text-anchor="middle" x="367.5" y="-1586.08" font-family="Arial" font-size="28.00" fill="#18323b">OhmFlux · Workflow</text>
+<!-- S -->
+<g id="node1" class="node">
+<title>S</title>
+<ellipse fill="#d5eae3" stroke="#a7bfbd" stroke-width="1.7" cx="156" cy="-1546.61" rx="50.41" ry="26.74"/>
+<text text-anchor="middle" x="156" y="-1541.61" font-family="Arial" font-size="20.00" fill="#16343b">Start</text>
+</g>
+<!-- A -->
+<g id="node2" class="node">
+<title>A</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M283,-1472.74C283,-1472.74 29,-1472.74 29,-1472.74 23,-1472.74 17,-1466.74 17,-1460.74 17,-1460.74 17,-1424.74 17,-1424.74 17,-1418.74 23,-1412.74 29,-1412.74 29,-1412.74 283,-1412.74 283,-1412.74 289,-1412.74 295,-1418.74 295,-1424.74 295,-1424.74 295,-1460.74 295,-1460.74 295,-1466.74 289,-1472.74 283,-1472.74"/>
+<text text-anchor="middle" x="156" y="-1448.74" font-family="Arial" font-size="20.00" fill="#16343b">Choose educational passive</text>
+<text text-anchor="middle" x="156" y="-1426.74" font-family="Arial" font-size="20.00" fill="#16343b">circuit or sparse system</text>
+</g>
+<!-- S&#45;&gt;A -->
+<g id="edge1" class="edge">
+<title>S&#45;&gt;A</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M156,-1519.64C156,-1507.94 156,-1493.9 156,-1481.1"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="158.8,-1480.9 156,-1472.9 153.2,-1480.9 158.8,-1480.9"/>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<polygon fill="#e6f2ee" stroke="#a7bfbd" stroke-width="1.7" points="156,-1365.74 0,-1313.74 156,-1261.74 312,-1313.74 156,-1365.74"/>
+<text text-anchor="middle" x="156" y="-1319.74" font-family="Arial" font-size="20.00" fill="#16343b">Parser and input</text>
+<text text-anchor="middle" x="156" y="-1297.74" font-family="Arial" font-size="20.00" fill="#16343b">validation pass?</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M156,-1412.6C156,-1401.14 156,-1387.54 156,-1374.18"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="158.8,-1373.92 156,-1365.92 153.2,-1373.92 158.8,-1373.92"/>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M228.5,-1114.74C228.5,-1114.74 27.5,-1114.74 27.5,-1114.74 21.5,-1114.74 15.5,-1108.74 15.5,-1102.74 15.5,-1102.74 15.5,-1066.74 15.5,-1066.74 15.5,-1060.74 21.5,-1054.74 27.5,-1054.74 27.5,-1054.74 228.5,-1054.74 228.5,-1054.74 234.5,-1054.74 240.5,-1060.74 240.5,-1066.74 240.5,-1066.74 240.5,-1102.74 240.5,-1102.74 240.5,-1108.74 234.5,-1114.74 228.5,-1114.74"/>
+<text text-anchor="middle" x="128" y="-1090.74" font-family="Arial" font-size="20.00" fill="#16343b">Reject unsupported or</text>
+<text text-anchor="middle" x="128" y="-1068.74" font-family="Arial" font-size="20.00" fill="#16343b">invalid input</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M149.92,-1263.48C144.72,-1221.3 137.34,-1161.45 132.61,-1123.11"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="135.34,-1122.4 131.58,-1114.8 129.78,-1123.08 135.34,-1122.4"/>
+<text text-anchor="middle" x="157.5" y="-1225.94" font-family="Arial" font-size="16.00" fill="#254740">No</text>
+</g>
+<!-- D -->
+<g id="node6" class="node">
+<title>D</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M434,-1197.74C434,-1197.74 186,-1197.74 186,-1197.74 180,-1197.74 174,-1191.74 174,-1185.74 174,-1185.74 174,-1149.74 174,-1149.74 174,-1143.74 180,-1137.74 186,-1137.74 186,-1137.74 434,-1137.74 434,-1137.74 440,-1137.74 446,-1143.74 446,-1149.74 446,-1149.74 446,-1185.74 446,-1185.74 446,-1191.74 440,-1197.74 434,-1197.74"/>
+<text text-anchor="middle" x="310" y="-1173.74" font-family="Arial" font-size="20.00" fill="#16343b">Assemble canonical sparse</text>
+<text text-anchor="middle" x="310" y="-1151.74" font-family="Arial" font-size="20.00" fill="#16343b">system</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge5" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M196.46,-1274.91C220.02,-1252.88 249.52,-1225.29 272.55,-1203.76"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="274.63,-1205.65 278.56,-1198.14 270.8,-1201.56 274.63,-1205.65"/>
+<text text-anchor="middle" x="265.5" y="-1225.94" font-family="Arial" font-size="16.00" fill="#254740">Yes</text>
+</g>
+<!-- Z -->
+<g id="node5" class="node">
+<title>Z</title>
+<ellipse fill="#d5eae3" stroke="#a7bfbd" stroke-width="1.7" cx="311" cy="-26.87" rx="45.92" ry="26.74"/>
+<text text-anchor="middle" x="311" y="-21.87" font-family="Arial" font-size="20.00" fill="#16343b">End</text>
+</g>
+<!-- C&#45;&gt;Z -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;Z</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M127.78,-1054.45C127.49,-1014.74 127,-948.74 127,-948.74 127,-948.74 127,-948.74 127,-129.74 127,-129.74 158,-100.74 158,-100.74 158,-100.74 223.26,-69.66 268.54,-48.09"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="269.88,-50.56 275.9,-44.59 267.47,-45.5 269.88,-50.56"/>
+</g>
+<!-- E -->
+<g id="node7" class="node">
+<title>E</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M430.5,-1031.74C430.5,-1031.74 209.5,-1031.74 209.5,-1031.74 203.5,-1031.74 197.5,-1025.74 197.5,-1019.74 197.5,-1019.74 197.5,-983.74 197.5,-983.74 197.5,-977.74 203.5,-971.74 209.5,-971.74 209.5,-971.74 430.5,-971.74 430.5,-971.74 436.5,-971.74 442.5,-977.74 442.5,-983.74 442.5,-983.74 442.5,-1019.74 442.5,-1019.74 442.5,-1025.74 436.5,-1031.74 430.5,-1031.74"/>
+<text text-anchor="middle" x="320" y="-1007.74" font-family="Arial" font-size="20.00" fill="#16343b">Check eligible numerical</text>
+<text text-anchor="middle" x="320" y="-985.74" font-family="Arial" font-size="20.00" fill="#16343b">solvers</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge6" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M311.79,-1137.42C313.45,-1110.13 315.94,-1069.35 317.74,-1039.82"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="320.54,-1039.96 318.23,-1031.81 314.95,-1039.62 320.54,-1039.96"/>
+</g>
+<!-- F -->
+<g id="node8" class="node">
+<title>F</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M476,-924.74C476,-924.74 224,-924.74 224,-924.74 218,-924.74 212,-918.74 212,-912.74 212,-912.74 212,-876.74 212,-876.74 212,-870.74 218,-864.74 224,-864.74 224,-864.74 476,-864.74 476,-864.74 482,-864.74 488,-870.74 488,-876.74 488,-876.74 488,-912.74 488,-912.74 488,-918.74 482,-924.74 476,-924.74"/>
+<text text-anchor="middle" x="350" y="-900.74" font-family="Arial" font-size="20.00" fill="#16343b">Run selected solver and</text>
+<text text-anchor="middle" x="350" y="-878.74" font-family="Arial" font-size="20.00" fill="#16343b">direct reference comparison</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge7" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M328.36,-971.49C331.8,-959.43 335.83,-945.32 339.48,-932.57"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="342.18,-933.29 341.69,-924.83 336.8,-931.75 342.18,-933.29"/>
+</g>
+<!-- G -->
+<g id="node9" class="node">
+<title>G</title>
+<polygon fill="#e6f2ee" stroke="#a7bfbd" stroke-width="1.7" points="389,-817.74 173,-765.74 389,-713.74 605,-765.74 389,-817.74"/>
+<text text-anchor="middle" x="389" y="-771.74" font-family="Arial" font-size="20.00" fill="#16343b">Residual and backward</text>
+<text text-anchor="middle" x="389" y="-749.74" font-family="Arial" font-size="20.00" fill="#16343b">error checks pass?</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge8" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M358.95,-864.6C362.78,-852.12 367.39,-837.11 371.84,-822.63"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="374.61,-823.13 374.29,-814.66 369.26,-821.48 374.61,-823.13"/>
+</g>
+<!-- H -->
+<g id="node10" class="node">
+<title>H</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M426,-649.74C426,-649.74 216,-649.74 216,-649.74 210,-649.74 204,-643.74 204,-637.74 204,-637.74 204,-601.74 204,-601.74 204,-595.74 210,-589.74 216,-589.74 216,-589.74 426,-589.74 426,-589.74 432,-589.74 438,-595.74 438,-601.74 438,-601.74 438,-637.74 438,-637.74 438,-643.74 432,-649.74 426,-649.74"/>
+<text text-anchor="middle" x="321" y="-625.74" font-family="Arial" font-size="20.00" fill="#16343b">Use verified reference</text>
+<text text-anchor="middle" x="321" y="-603.74" font-family="Arial" font-size="20.00" fill="#16343b">fallback when available</text>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge9" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M367.3,-718.78C357.98,-699.05 347.24,-676.3 338.45,-657.68"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="340.76,-656.02 334.81,-649.98 335.69,-658.41 340.76,-656.02"/>
+<text text-anchor="middle" x="362.5" y="-677.94" font-family="Arial" font-size="16.00" fill="#254740">No</text>
+</g>
+<!-- I -->
+<g id="node11" class="node">
+<title>I</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M487,-542.74C487,-542.74 233,-542.74 233,-542.74 227,-542.74 221,-536.74 221,-530.74 221,-530.74 221,-494.74 221,-494.74 221,-488.74 227,-482.74 233,-482.74 233,-482.74 487,-482.74 487,-482.74 493,-482.74 499,-488.74 499,-494.74 499,-494.74 499,-530.74 499,-530.74 499,-536.74 493,-542.74 487,-542.74"/>
+<text text-anchor="middle" x="360" y="-518.74" font-family="Arial" font-size="20.00" fill="#16343b">Inspect computed result and</text>
+<text text-anchor="middle" x="360" y="-496.74" font-family="Arial" font-size="20.00" fill="#16343b">solver status</text>
+</g>
+<!-- G&#45;&gt;I -->
+<g id="edge10" class="edge">
+<title>G&#45;&gt;I</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M414.11,-719.62C432.04,-687.4 453,-649.74 453,-649.74 453,-649.74 453,-589.74 453,-589.74 453,-589.74 426.58,-568.15 401.91,-547.99"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="403.66,-545.8 395.69,-542.91 400.11,-550.14 403.66,-545.8"/>
+<text text-anchor="middle" x="466.5" y="-615.94" font-family="Arial" font-size="16.00" fill="#254740">Yes</text>
+</g>
+<!-- H&#45;&gt;I -->
+<g id="edge11" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M331.86,-589.49C336.34,-577.43 341.58,-563.32 346.32,-550.57"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="349.03,-551.31 349.19,-542.83 343.78,-549.36 349.03,-551.31"/>
+</g>
+<!-- J -->
+<g id="node12" class="node">
+<title>J</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M476.5,-435.74C476.5,-435.74 243.5,-435.74 243.5,-435.74 237.5,-435.74 231.5,-429.74 231.5,-423.74 231.5,-423.74 231.5,-387.74 231.5,-387.74 231.5,-381.74 237.5,-375.74 243.5,-375.74 243.5,-375.74 476.5,-375.74 476.5,-375.74 482.5,-375.74 488.5,-381.74 488.5,-387.74 488.5,-387.74 488.5,-423.74 488.5,-423.74 488.5,-429.74 482.5,-435.74 476.5,-435.74"/>
+<text text-anchor="middle" x="360" y="-411.74" font-family="Arial" font-size="20.00" fill="#16343b">Review grouped research</text>
+<text text-anchor="middle" x="360" y="-389.74" font-family="Arial" font-size="20.00" fill="#16343b">benchmark</text>
+</g>
+<!-- I&#45;&gt;J -->
+<g id="edge12" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M360,-482.49C360,-470.55 360,-456.59 360,-443.93"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="362.8,-443.83 360,-435.83 357.2,-443.83 362.8,-443.83"/>
+</g>
+<!-- K -->
+<g id="node13" class="node">
+<title>K</title>
+<polygon fill="#e6f2ee" stroke="#a7bfbd" stroke-width="1.7" points="360,-328.74 180,-276.74 360,-224.74 540,-276.74 360,-328.74"/>
+<text text-anchor="middle" x="360" y="-282.74" font-family="Arial" font-size="20.00" fill="#16343b">All promotion gates</text>
+<text text-anchor="middle" x="360" y="-260.74" font-family="Arial" font-size="20.00" fill="#16343b">pass?</text>
+</g>
+<!-- J&#45;&gt;K -->
+<g id="edge13" class="edge">
+<title>J&#45;&gt;K</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M360,-375.6C360,-364.14 360,-350.54 360,-337.18"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="362.8,-336.92 360,-328.92 357.2,-336.92 362.8,-336.92"/>
+</g>
+<!-- L -->
+<g id="node14" class="node">
+<title>L</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M437,-149.74C437,-149.74 185,-149.74 185,-149.74 179,-149.74 173,-143.74 173,-137.74 173,-137.74 173,-123.74 173,-123.74 173,-117.74 179,-111.74 185,-111.74 185,-111.74 437,-111.74 437,-111.74 443,-111.74 449,-117.74 449,-123.74 449,-123.74 449,-137.74 449,-137.74 449,-143.74 443,-149.74 437,-149.74"/>
+<text text-anchor="middle" x="311" y="-125.74" font-family="Arial" font-size="20.00" fill="#16343b">Retain reference&#45;only policy</text>
+</g>
+<!-- K&#45;&gt;L -->
+<g id="edge14" class="edge">
+<title>K&#45;&gt;L</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M344.09,-228.99C336.04,-205.31 326.56,-177.47 319.82,-157.66"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="322.43,-156.63 317.2,-149.96 317.12,-158.43 322.43,-156.63"/>
+<text text-anchor="middle" x="344.5" y="-188.94" font-family="Arial" font-size="16.00" fill="#254740">No</text>
+</g>
+<!-- M -->
+<g id="node15" class="node">
+<title>M</title>
+<path fill="#ffffff" stroke="#a7bfbd" stroke-width="1.7" d="M723,-160.74C723,-160.74 491,-160.74 491,-160.74 485,-160.74 479,-154.74 479,-148.74 479,-148.74 479,-112.74 479,-112.74 479,-106.74 485,-100.74 491,-100.74 491,-100.74 723,-100.74 723,-100.74 729,-100.74 735,-106.74 735,-112.74 735,-112.74 735,-148.74 735,-148.74 735,-154.74 729,-160.74 723,-160.74"/>
+<text text-anchor="middle" x="607" y="-136.74" font-family="Arial" font-size="20.00" fill="#16343b">Record eligible promotion</text>
+<text text-anchor="middle" x="607" y="-114.74" font-family="Arial" font-size="20.00" fill="#16343b">status</text>
+</g>
+<!-- K&#45;&gt;M -->
+<g id="edge15" class="edge">
+<title>K&#45;&gt;M</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M418.54,-241.61C458.29,-218.44 510.59,-187.94 550.02,-164.96"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="551.72,-167.21 557.22,-160.76 548.9,-162.37 551.72,-167.21"/>
+<text text-anchor="middle" x="525.5" y="-188.94" font-family="Arial" font-size="16.00" fill="#254740">Yes</text>
+</g>
+<!-- L&#45;&gt;Z -->
+<g id="edge16" class="edge">
+<title>L&#45;&gt;Z</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M311,-111.53C311,-97.88 311,-78.8 311,-62.31"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="313.8,-61.96 311,-53.96 308.2,-61.96 313.8,-61.96"/>
+</g>
+<!-- M&#45;&gt;Z -->
+<g id="edge17" class="edge">
+<title>M&#45;&gt;Z</title>
+<path fill="none" stroke="#4c6c69" stroke-width="1.6" d="M522.57,-100.68C469.06,-82.27 401.84,-59.13 357.72,-43.95"/>
+<polygon fill="#4c6c69" stroke="#4c6c69" stroke-width="1.6" points="358.5,-41.26 350.03,-41.3 356.68,-46.55 358.5,-41.26"/>
+</g>
+</g>
+</svg>

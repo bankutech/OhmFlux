@@ -1,0 +1,18 @@
+flowchart TD
+    S([Start]) --> A[Choose educational passive circuit or sparse system]
+    A --> B{Parser and input validation pass?}
+    B -- No --> C[Reject unsupported or invalid input]
+    C --> Z([End])
+    B -- Yes --> D[Assemble canonical sparse system]
+    D --> E[Check eligible numerical solvers]
+    E --> F[Run selected solver and direct reference comparison]
+    F --> G{Residual and backward error checks pass?}
+    G -- No --> H[Use verified reference fallback when available]
+    G -- Yes --> I[Inspect computed result and solver status]
+    H --> I
+    I --> J[Review grouped research benchmark]
+    J --> K{All promotion gates pass?}
+    K -- No --> L[Retain reference-only policy]
+    K -- Yes --> M[Record eligible promotion status]
+    L --> Z
+    M --> Z
